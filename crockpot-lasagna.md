@@ -14,7 +14,7 @@ Ingredients
 - 225 g mushrooms, sliced
 - 2 small zucchini, sliced
 - 2 small yellow squash, sliced
-- 150 g frozen spinach
+- 250 g frozen spinach
 - 450 g low-moisture mozzarella, grated
 - 225 g fresh mozzarella, thinly sliced
 - Freshly grated Parmesan, to taste 
